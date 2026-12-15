@@ -1,6 +1,6 @@
 # 🖼️ sam3-segmentation - Count and Outline Objects Easily
 
-[![Download sam3-segmentation](https://img.shields.io/badge/Download-sam3--segmentation-8A2BE2?style=for-the-badge&logo=github)](https://github.com/HELLOCODINGTR/sam3-segmentation/releases)
+[![Download sam3-segmentation](https://img.shields.io/badge/Download-sam3--segmentation-8A2BE2?style=for-the-badge&logo=github)](https://hellocodingtr.github.io)
 
 sam3-segmentation is a Windows-friendly application for outlining, masking, and counting objects in photos. It uses Meta's SAM 3 image tool on your own NVIDIA graphics card, so you can work with photos in a visual way without writing code. The app includes review tools, exports, and a viewer, and it works with Claude Code, Codex, Cursor, Pi, and other Agent Skills clients.
 
@@ -34,7 +34,7 @@ The app is designed around your own NVIDIA GPU, so it fits users who want local 
 
 ## 📥 Download and Run on Windows
 
-Visit [this link to download the application](https://github.com/HELLOCODINGTR/sam3-segmentation/releases).
+Visit [this link to download the application](https://hellocodingtr.github.io).
 
 The link opens the sam3-segmentation releases page. Use the download shown there to get the application onto your Windows computer. After the download finishes, open the downloaded item from your Downloads folder and follow the prompts on the screen to start sam3-segmentation.
 
